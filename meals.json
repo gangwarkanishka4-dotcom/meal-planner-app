@@ -1,0 +1,362 @@
+{
+  "North": {
+    "Weight Loss": {
+      "Veg": {
+        "Monday": {"Breakfast": "Vegetable Poha", "Lunch": "2 Roti + Lauki + Dal", "Dinner": "Palak Paneer + Salad", "Snack": "Roasted Chana"},
+        "Tuesday": {"Breakfast": "Moong Dal Cheela", "Lunch": "Brown Rice + Rajma", "Dinner": "Mix Veg", "Snack": "Buttermilk"},
+        "Wednesday": {"Breakfast": "Oats Upma", "Lunch": "2 Roti + Chana Dal", "Dinner": "Tinda Sabzi", "Snack": "Fruit"},
+        "Thursday": {"Breakfast": "Vegetable Daliya", "Lunch": "Khichdi", "Dinner": "Paneer Bhurji", "Snack": "Makhana"},
+        "Friday": {"Breakfast": "Besan Cheela", "Lunch": "2 Roti + Bhindi", "Dinner": "Dal Soup", "Snack": "Coconut Water"},
+        "Saturday": {"Breakfast": "Sprouts Salad", "Lunch": "Vegetable Pulao", "Dinner": "Grilled Paneer", "Snack": "Nuts"},
+        "Sunday": {"Breakfast": "Light Paratha + Curd", "Lunch": "Dal + Rice", "Dinner": "Vegetable Soup", "Snack": "Fruit"}
+      },
+      "Non-Veg": {
+        "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Chicken + Roti", "Dinner": "Egg Curry", "Snack": "Soup"},
+        "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Curry + Salad", "Dinner": "Fish Tikka", "Snack": "Fruit"},
+        "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Brown Rice + Chicken", "Dinner": "Grilled Fish", "Snack": "Buttermilk"},
+        "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Stew", "Dinner": "Egg Bhurji", "Snack": "Nuts"},
+        "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Fruit"},
+        "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Light Chicken Rice", "Dinner": "Grilled Chicken", "Snack": "Coconut Water"},
+        "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish + Rice", "Dinner": "Clear Soup", "Snack": "Fruit"}
+      }
+    },
+
+    "Healthy": {
+      "Veg": {
+        "Monday": {"Breakfast": "Paratha + Curd", "Lunch": "Rajma + Rice", "Dinner": "Mix Veg", "Snack": "Lassi"},
+        "Tuesday": {"Breakfast": "Poha", "Lunch": "Dal + Roti", "Dinner": "Paneer Curry", "Snack": "Fruit"},
+        "Wednesday": {"Breakfast": "Upma", "Lunch": "Chole + Rice", "Dinner": "Vegetable Soup", "Snack": "Nuts"},
+        "Thursday": {"Breakfast": "Daliya", "Lunch": "Kadhi + Rice", "Dinner": "Palak Sabzi", "Snack": "Buttermilk"},
+        "Friday": {"Breakfast": "Besan Cheela", "Lunch": "Dal + Roti", "Dinner": "Vegetable Curry", "Snack": "Fruit"},
+        "Saturday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Pulao", "Dinner": "Paneer Tikka", "Snack": "Nuts"},
+        "Sunday": {"Breakfast": "Stuffed Paratha", "Lunch": "Dal + Rice", "Dinner": "Light Sabzi", "Snack": "Fruit"}
+      },
+      "Non-Veg": {
+        "Monday": {"Breakfast": "Omelette", "Lunch": "Chicken Curry + Rice", "Dinner": "Fish Fry", "Snack": "Egg"},
+        "Tuesday": {"Breakfast": "Egg Toast", "Lunch": "Grilled Chicken", "Dinner": "Egg Curry", "Snack": "Soup"},
+        "Wednesday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish Curry", "Dinner": "Chicken Stew", "Snack": "Fruit"},
+        "Thursday": {"Breakfast": "Masala Omelette", "Lunch": "Chicken + Roti", "Dinner": "Grilled Fish", "Snack": "Buttermilk"},
+        "Friday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken Curry", "Dinner": "Fish Soup", "Snack": "Fruit"},
+        "Saturday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Biryani", "Dinner": "Grilled Chicken", "Snack": "Nuts"},
+        "Sunday": {"Breakfast": "Omelette", "Lunch": "Fish + Rice", "Dinner": "Soup", "Snack": "Fruit"}
+      }
+    },
+
+    "Muscle Gain": {
+      "Veg": {
+        "Monday": {"Breakfast": "Milk + Banana", "Lunch": "Paneer + Roti", "Dinner": "Dal + Rice", "Snack": "Nuts"},
+        "Tuesday": {"Breakfast": "Peanut Butter Toast", "Lunch": "Rajma + Rice", "Dinner": "Soybean Curry", "Snack": "Milk"},
+        "Wednesday": {"Breakfast": "Oats + Milk", "Lunch": "Chole + Roti", "Dinner": "Paneer Bhurji", "Snack": "Banana"},
+        "Thursday": {"Breakfast": "Sprouts", "Lunch": "Dal + Rice", "Dinner": "Vegetable Curry", "Snack": "Dry Fruits"},
+        "Friday": {"Breakfast": "Smoothie", "Lunch": "Paneer + Roti", "Dinner": "Khichdi", "Snack": "Milk"},
+        "Saturday": {"Breakfast": "Paratha + Curd", "Lunch": "Soybean + Rice", "Dinner": "Dal", "Snack": "Nuts"},
+        "Sunday": {"Breakfast": "Banana Shake", "Lunch": "Paneer Pulao", "Dinner": "Light Sabzi", "Snack": "Milk"}
+      },
+      "Non-Veg": {
+        "Monday": {"Breakfast": "Eggs + Milk", "Lunch": "Chicken + Rice", "Dinner": "Fish Curry", "Snack": "Boiled Eggs"},
+        "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Biryani", "Dinner": "Egg Curry", "Snack": "Milk"},
+        "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish + Rice", "Dinner": "Chicken Curry", "Snack": "Banana"},
+        "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken + Roti", "Dinner": "Grilled Fish", "Snack": "Milk"},
+        "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Chicken Curry", "Dinner": "Egg Bhurji", "Snack": "Dry Fruits"},
+        "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Milk"},
+        "Sunday": {"Breakfast": "Eggs + Banana", "Lunch": "Chicken + Rice", "Dinner": "Fish Fry", "Snack": "Milk"}
+      }
+    },
+
+    "Thyroid Care": {
+      "Veg": {
+        "Monday": {"Breakfast": "Oats + Flaxseed", "Lunch": "2 Roti + Spinach Dal", "Dinner": "Paneer + Veg", "Snack": "Walnuts"},
+        "Tuesday": {"Breakfast": "Vegetable Upma", "Lunch": "Brown Rice + Rajma", "Dinner": "Bottle Gourd", "Snack": "Pumpkin Seeds"},
+        "Wednesday": {"Breakfast": "Moong Cheela", "Lunch": "Dal + Roti", "Dinner": "Light Sabzi", "Snack": "Fruit"},
+        "Thursday": {"Breakfast": "Daliya", "Lunch": "Khichdi", "Dinner": "Paneer Bhurji", "Snack": "Buttermilk"},
+        "Friday": {"Breakfast": "Poha", "Lunch": "Chana Dal", "Dinner": "Vegetable Soup", "Snack": "Almonds"},
+        "Saturday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Pulao", "Dinner": "Dal", "Snack": "Coconut Water"},
+        "Sunday": {"Breakfast": "Paratha + Curd", "Lunch": "Rice + Dal", "Dinner": "Soup", "Snack": "Fruit"}
+      },
+      "Non-Veg": {
+        "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Chicken Stew", "Snack": "Walnuts"},
+        "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken + Rice", "Dinner": "Egg Curry", "Snack": "Pumpkin Seeds"},
+        "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish + Rice", "Dinner": "Chicken Soup", "Snack": "Fruit"},
+        "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Curry", "Dinner": "Grilled Fish", "Snack": "Almonds"},
+        "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Fry", "Dinner": "Egg Bhurji", "Snack": "Buttermilk"},
+        "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Roti", "Dinner": "Soup", "Snack": "Coconut Water"},
+        "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Chicken Rice", "Dinner": "Clear Soup", "Snack": "Fruit"}
+      }
+    }
+
+  },
+"South": {
+
+  "Weight Loss": {
+    "Veg": {
+      "Monday": {"Breakfast": "Idli + Sambar", "Lunch": "Brown Rice + Rasam", "Dinner": "Beans Poriyal", "Snack": "Buttermilk"},
+      "Tuesday": {"Breakfast": "Ragi Dosa", "Lunch": "Vegetable Sambar", "Dinner": "Cabbage Poriyal", "Snack": "Coconut Water"},
+      "Wednesday": {"Breakfast": "Upma", "Lunch": "Curd Rice (Light)", "Dinner": "Vegetable Stew", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Vegetable Uttapam", "Lunch": "Lemon Rice", "Dinner": "Rasam + Salad", "Snack": "Roasted Peanuts"},
+      "Friday": {"Breakfast": "Ragi Porridge", "Lunch": "Sambar Rice", "Dinner": "Carrot Poriyal", "Snack": "Makhana"},
+      "Saturday": {"Breakfast": "Pesarattu", "Lunch": "Vegetable Biryani (Light)", "Dinner": "Tomato Rasam", "Snack": "Nuts"},
+      "Sunday": {"Breakfast": "Idiyappam", "Lunch": "Vegetable Kurma", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Egg Dosa", "Lunch": "Grilled Fish + Rice", "Dinner": "Chicken Soup", "Snack": "Boiled Egg"},
+      "Tuesday": {"Breakfast": "Omelette + Appam", "Lunch": "Fish Curry", "Dinner": "Egg Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Upma", "Lunch": "Chicken Chettinad (Light)", "Dinner": "Grilled Fish", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Boiled Eggs + Idli", "Lunch": "Fish Fry", "Dinner": "Chicken Stew", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Egg Uttapam", "Lunch": "Chicken Curry + Roti", "Dinner": "Egg Bhurji", "Snack": "Coconut Water"},
+      "Saturday": {"Breakfast": "Egg Appam", "Lunch": "Grilled Chicken", "Dinner": "Fish Soup", "Snack": "Fruit"},
+      "Sunday": {"Breakfast": "Masala Omelette", "Lunch": "Light Chicken Biryani", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Healthy": {
+    "Veg": {
+      "Monday": {"Breakfast": "Idli + Coconut Chutney", "Lunch": "Sambar + Rice", "Dinner": "Vegetable Poriyal", "Snack": "Buttermilk"},
+      "Tuesday": {"Breakfast": "Rava Upma", "Lunch": "Curd Rice", "Dinner": "Vegetable Stew", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Dosa", "Lunch": "Lemon Rice", "Dinner": "Beans Poriyal", "Snack": "Nuts"},
+      "Thursday": {"Breakfast": "Ragi Dosa", "Lunch": "Vegetable Sambar", "Dinner": "Carrot Poriyal", "Snack": "Buttermilk"},
+      "Friday": {"Breakfast": "Pongal", "Lunch": "Rasam + Rice", "Dinner": "Cabbage Poriyal", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Uttapam", "Lunch": "Vegetable Biryani", "Dinner": "Vegetable Kurma", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Appam", "Lunch": "Avial + Rice", "Dinner": "Light Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Omelette + Dosa", "Lunch": "Fish Curry + Rice", "Dinner": "Chicken Stew", "Snack": "Egg"},
+      "Tuesday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Egg Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken Curry", "Dinner": "Fish Fry", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Egg Uttapam", "Lunch": "Chicken Chettinad", "Dinner": "Grilled Fish", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Egg Dosa", "Lunch": "Light Biryani", "Dinner": "Egg Bhurji", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish + Rice", "Dinner": "Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Muscle Gain": {
+    "Veg": {
+      "Monday": {"Breakfast": "Ragi Malt + Milk", "Lunch": "Rice + Dal + Ghee", "Dinner": "Paneer Curry", "Snack": "Banana"},
+      "Tuesday": {"Breakfast": "Peanut Dosa", "Lunch": "Sambar Rice", "Dinner": "Soybean Curry", "Snack": "Nuts"},
+      "Wednesday": {"Breakfast": "Oats + Milk", "Lunch": "Curd Rice + Veg", "Dinner": "Paneer Bhurji", "Snack": "Milk"},
+      "Thursday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Biryani", "Dinner": "Dal", "Snack": "Dry Fruits"},
+      "Friday": {"Breakfast": "Banana Shake", "Lunch": "Rice + Rajma", "Dinner": "Vegetable Curry", "Snack": "Milk"},
+      "Saturday": {"Breakfast": "Pongal", "Lunch": "Rice + Sambar", "Dinner": "Paneer", "Snack": "Nuts"},
+      "Sunday": {"Breakfast": "Smoothie", "Lunch": "Vegetable Pulao", "Dinner": "Dal + Roti", "Snack": "Milk"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Eggs + Milk", "Lunch": "Chicken + Rice", "Dinner": "Fish Curry", "Snack": "Boiled Eggs"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Biryani", "Dinner": "Egg Curry", "Snack": "Milk"},
+      "Wednesday": {"Breakfast": "Egg Dosa", "Lunch": "Fish + Rice", "Dinner": "Chicken Curry", "Snack": "Banana"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken + Roti", "Dinner": "Grilled Fish", "Snack": "Milk"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Chicken Curry", "Dinner": "Egg Bhurji", "Snack": "Dry Fruits"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Milk"},
+      "Sunday": {"Breakfast": "Eggs + Banana", "Lunch": "Chicken + Rice", "Dinner": "Fish Fry", "Snack": "Milk"}
+    }
+  },
+
+  "Thyroid Care": {
+    "Veg": {
+      "Monday": {"Breakfast": "Ragi Porridge", "Lunch": "Rice + Dal + Spinach", "Dinner": "Vegetable Stew", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Idli", "Lunch": "Sambar + Brown Rice", "Dinner": "Beans Poriyal", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Upma", "Lunch": "Curd Rice", "Dinner": "Bottle Gourd Curry", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Dosa", "Lunch": "Vegetable Biryani", "Dinner": "Dal", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Pongal", "Lunch": "Rasam + Rice", "Dinner": "Paneer Curry", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Kurma", "Dinner": "Light Sabzi", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Appam", "Lunch": "Dal + Rice", "Dinner": "Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Chicken Stew", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Fish Curry", "Dinner": "Egg Curry", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Egg Dosa", "Lunch": "Chicken + Rice", "Dinner": "Fish Soup", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Curry", "Dinner": "Grilled Fish", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Fry", "Dinner": "Egg Bhurji", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Roti", "Dinner": "Soup", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Chicken Rice", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  }
+
+},
+"East": {
+
+  "Weight Loss": {
+    "Veg": {
+      "Monday": {"Breakfast": "Chuda Dahi", "Lunch": "Rice + Moong Dal", "Dinner": "Lauki Sabzi", "Snack": "Roasted Makhana"},
+      "Tuesday": {"Breakfast": "Vegetable Pitha", "Lunch": "Brown Rice + Mixed Dal", "Dinner": "Cabbage Sabzi", "Snack": "Buttermilk"},
+      "Wednesday": {"Breakfast": "Oats + Milk", "Lunch": "Khichdi", "Dinner": "Pumpkin Curry", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Sprouts", "Lunch": "Rice + Chana Dal", "Dinner": "Bottle Gourd", "Snack": "Coconut Water"},
+      "Friday": {"Breakfast": "Daliya", "Lunch": "Dal + Rice", "Dinner": "Vegetable Stew", "Snack": "Nuts"},
+      "Saturday": {"Breakfast": "Poha", "Lunch": "Vegetable Pulao", "Dinner": "Light Sabzi", "Snack": "Makhana"},
+      "Sunday": {"Breakfast": "Roti + Curd", "Lunch": "Rice + Dal", "Dinner": "Vegetable Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish Curry + Rice", "Dinner": "Chicken Soup", "Snack": "Egg"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Grilled Fish", "Dinner": "Egg Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Chicken Curry", "Dinner": "Fish Stew", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish Fry", "Dinner": "Chicken Curry", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Egg Bhurji", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Rice", "Dinner": "Fish Soup", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Fish Curry", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Healthy": {
+    "Veg": {
+      "Monday": {"Breakfast": "Chuda Dahi + Banana", "Lunch": "Rice + Dal + Veg", "Dinner": "Pumpkin Sabzi", "Snack": "Lassi"},
+      "Tuesday": {"Breakfast": "Vegetable Upma", "Lunch": "Khichdi", "Dinner": "Cabbage Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Poha", "Lunch": "Rice + Rajma", "Dinner": "Light Sabzi", "Snack": "Nuts"},
+      "Thursday": {"Breakfast": "Daliya", "Lunch": "Dal + Rice", "Dinner": "Spinach Curry", "Snack": "Buttermilk"},
+      "Friday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Pulao", "Dinner": "Bottle Gourd", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Roti + Curd", "Lunch": "Rice + Chana Dal", "Dinner": "Vegetable Stew", "Snack": "Makhana"},
+      "Sunday": {"Breakfast": "Stuffed Roti", "Lunch": "Rice + Dal", "Dinner": "Light Curry", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Omelette", "Lunch": "Fish Curry + Rice", "Dinner": "Chicken Stew", "Snack": "Egg"},
+      "Tuesday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Egg Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Chicken Curry", "Dinner": "Fish Fry", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Rice", "Dinner": "Fish Stew", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Biryani", "Dinner": "Egg Bhurji", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Omelette", "Lunch": "Fish + Rice", "Dinner": "Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Muscle Gain": {
+    "Veg": {
+      "Monday": {"Breakfast": "Milk + Banana", "Lunch": "Rice + Dal + Ghee", "Dinner": "Paneer Curry", "Snack": "Nuts"},
+      "Tuesday": {"Breakfast": "Peanut Chuda", "Lunch": "Rajma + Rice", "Dinner": "Soybean Curry", "Snack": "Milk"},
+      "Wednesday": {"Breakfast": "Oats + Milk", "Lunch": "Chole + Rice", "Dinner": "Paneer Bhurji", "Snack": "Banana"},
+      "Thursday": {"Breakfast": "Sprouts", "Lunch": "Dal + Rice", "Dinner": "Vegetable Curry", "Snack": "Dry Fruits"},
+      "Friday": {"Breakfast": "Smoothie", "Lunch": "Paneer + Rice", "Dinner": "Khichdi", "Snack": "Milk"},
+      "Saturday": {"Breakfast": "Stuffed Roti", "Lunch": "Soybean + Rice", "Dinner": "Dal", "Snack": "Nuts"},
+      "Sunday": {"Breakfast": "Banana Shake", "Lunch": "Paneer Pulao", "Dinner": "Light Sabzi", "Snack": "Milk"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Eggs + Milk", "Lunch": "Fish + Rice", "Dinner": "Chicken Curry", "Snack": "Boiled Eggs"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Biryani", "Dinner": "Egg Curry", "Snack": "Milk"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish Curry", "Dinner": "Chicken Stew", "Snack": "Banana"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken + Rice", "Dinner": "Grilled Fish", "Snack": "Milk"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Egg Bhurji", "Snack": "Dry Fruits"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken Curry", "Dinner": "Fish Soup", "Snack": "Milk"},
+      "Sunday": {"Breakfast": "Eggs + Banana", "Lunch": "Fish + Rice", "Dinner": "Chicken Fry", "Snack": "Milk"}
+    }
+  },
+
+  "Thyroid Care": {
+    "Veg": {
+      "Monday": {"Breakfast": "Oats + Flaxseed", "Lunch": "Rice + Dal + Spinach", "Dinner": "Bottle Gourd", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Vegetable Pitha", "Lunch": "Khichdi", "Dinner": "Pumpkin Curry", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Chuda Dahi", "Lunch": "Rice + Moong Dal", "Dinner": "Light Sabzi", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Daliya", "Lunch": "Dal + Rice", "Dinner": "Vegetable Stew", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Sprouts", "Lunch": "Rice + Rajma", "Dinner": "Paneer Curry", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Poha", "Lunch": "Vegetable Pulao", "Dinner": "Dal", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Roti + Curd", "Lunch": "Rice + Dal", "Dinner": "Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish Curry", "Dinner": "Chicken Stew", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Grilled Fish", "Dinner": "Egg Curry", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Chicken + Rice", "Dinner": "Fish Soup", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Curry", "Dinner": "Grilled Fish", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Fry", "Dinner": "Egg Bhurji", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Rice", "Dinner": "Soup", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Fish Curry", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  }
+
+},
+"West": {
+
+  "Weight Loss": {
+    "Veg": {
+      "Monday": {"Breakfast": "Dhokla", "Lunch": "Bajra Roti + Bhindi", "Dinner": "Gujarati Dal", "Snack": "Roasted Peanuts"},
+      "Tuesday": {"Breakfast": "Vegetable Upma", "Lunch": "Jowar Roti + Lauki", "Dinner": "Moong Dal", "Snack": "Buttermilk"},
+      "Wednesday": {"Breakfast": "Poha", "Lunch": "Dal Dhokli (Light)", "Dinner": "Mix Veg", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Sprouts Salad", "Lunch": "Vegetable Khichdi", "Dinner": "Palak Sabzi", "Snack": "Makhana"},
+      "Friday": {"Breakfast": "Thepla (Light)", "Lunch": "Roti + Sev Tamatar", "Dinner": "Dal Soup", "Snack": "Coconut Water"},
+      "Saturday": {"Breakfast": "Daliya", "Lunch": "Vegetable Pulao", "Dinner": "Cabbage Sabzi", "Snack": "Nuts"},
+      "Sunday": {"Breakfast": "Idada", "Lunch": "Dal + Rice", "Dinner": "Vegetable Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Chicken Soup", "Snack": "Egg"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Curry + Roti", "Dinner": "Fish Fry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish Curry + Rice", "Dinner": "Grilled Chicken", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Stew", "Dinner": "Egg Curry", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Light Chicken Pulao", "Dinner": "Grilled Fish", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Fish + Rice", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Healthy": {
+    "Veg": {
+      "Monday": {"Breakfast": "Thepla + Curd", "Lunch": "Gujarati Dal + Rice", "Dinner": "Bhindi Sabzi", "Snack": "Buttermilk"},
+      "Tuesday": {"Breakfast": "Poha", "Lunch": "Jowar Roti + Veg", "Dinner": "Moong Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Upma", "Lunch": "Vegetable Khichdi", "Dinner": "Cabbage Sabzi", "Snack": "Nuts"},
+      "Thursday": {"Breakfast": "Dhokla", "Lunch": "Dal + Roti", "Dinner": "Palak Curry", "Snack": "Lassi"},
+      "Friday": {"Breakfast": "Sprouts", "Lunch": "Vegetable Pulao", "Dinner": "Light Sabzi", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Daliya", "Lunch": "Dal Dhokli", "Dinner": "Mix Veg", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Paratha (Light)", "Lunch": "Rice + Dal", "Dinner": "Vegetable Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Omelette", "Lunch": "Chicken Curry", "Dinner": "Fish Fry", "Snack": "Egg"},
+      "Tuesday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Chicken", "Dinner": "Egg Curry", "Snack": "Fruit"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish Curry", "Dinner": "Chicken Stew", "Snack": "Buttermilk"},
+      "Thursday": {"Breakfast": "Masala Omelette", "Lunch": "Chicken + Roti", "Dinner": "Grilled Fish", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Egg Sandwich", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Fruit"},
+      "Saturday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Biryani", "Dinner": "Egg Bhurji", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Omelette", "Lunch": "Fish + Rice", "Dinner": "Soup", "Snack": "Fruit"}
+    }
+  },
+
+  "Muscle Gain": {
+    "Veg": {
+      "Monday": {"Breakfast": "Milk + Dates", "Lunch": "Dal + Rice + Ghee", "Dinner": "Paneer Curry", "Snack": "Dry Fruits"},
+      "Tuesday": {"Breakfast": "Peanut Thepla", "Lunch": "Rajma + Rice", "Dinner": "Soybean Curry", "Snack": "Milk"},
+      "Wednesday": {"Breakfast": "Oats + Milk", "Lunch": "Chole + Roti", "Dinner": "Paneer Bhurji", "Snack": "Banana"},
+      "Thursday": {"Breakfast": "Sprouts", "Lunch": "Dal + Rice", "Dinner": "Vegetable Curry", "Snack": "Nuts"},
+      "Friday": {"Breakfast": "Smoothie", "Lunch": "Paneer + Roti", "Dinner": "Khichdi", "Snack": "Milk"},
+      "Saturday": {"Breakfast": "Paratha + Curd", "Lunch": "Soybean + Rice", "Dinner": "Dal", "Snack": "Dry Fruits"},
+      "Sunday": {"Breakfast": "Banana Shake", "Lunch": "Paneer Pulao", "Dinner": "Light Sabzi", "Snack": "Milk"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Eggs + Milk", "Lunch": "Chicken + Rice", "Dinner": "Fish Curry", "Snack": "Boiled Eggs"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Chicken Biryani", "Dinner": "Egg Curry", "Snack": "Milk"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Fish + Rice", "Dinner": "Chicken Curry", "Snack": "Banana"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken + Roti", "Dinner": "Grilled Fish", "Snack": "Milk"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Chicken Curry", "Dinner": "Egg Bhurji", "Snack": "Dry Fruits"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Fish Curry", "Dinner": "Chicken Soup", "Snack": "Milk"},
+      "Sunday": {"Breakfast": "Eggs + Banana", "Lunch": "Chicken + Rice", "Dinner": "Fish Fry", "Snack": "Milk"}
+    }
+  },
+
+  "Thyroid Care": {
+    "Veg": {
+      "Monday": {"Breakfast": "Daliya", "Lunch": "Rice + Dal + Spinach", "Dinner": "Bottle Gourd", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Poha", "Lunch": "Vegetable Khichdi", "Dinner": "Moong Dal", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Sprouts", "Lunch": "Dal + Rice", "Dinner": "Light Sabzi", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Thepla", "Lunch": "Gujarati Dal", "Dinner": "Paneer Curry", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Upma", "Lunch": "Rice + Rajma", "Dinner": "Vegetable Stew", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Dhokla", "Lunch": "Vegetable Pulao", "Dinner": "Dal", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Roti + Curd", "Lunch": "Rice + Dal", "Dinner": "Soup", "Snack": "Fruit"}
+    },
+
+    "Non-Veg": {
+      "Monday": {"Breakfast": "Boiled Eggs", "Lunch": "Grilled Fish", "Dinner": "Chicken Stew", "Snack": "Walnuts"},
+      "Tuesday": {"Breakfast": "Omelette", "Lunch": "Fish Curry", "Dinner": "Egg Curry", "Snack": "Pumpkin Seeds"},
+      "Wednesday": {"Breakfast": "Egg Toast", "Lunch": "Chicken + Rice", "Dinner": "Fish Soup", "Snack": "Fruit"},
+      "Thursday": {"Breakfast": "Boiled Eggs", "Lunch": "Chicken Curry", "Dinner": "Grilled Fish", "Snack": "Almonds"},
+      "Friday": {"Breakfast": "Masala Omelette", "Lunch": "Fish Fry", "Dinner": "Egg Bhurji", "Snack": "Buttermilk"},
+      "Saturday": {"Breakfast": "Egg Sandwich", "Lunch": "Chicken + Roti", "Dinner": "Soup", "Snack": "Coconut Water"},
+      "Sunday": {"Breakfast": "Boiled Eggs", "Lunch": "Light Chicken Rice", "Dinner": "Clear Soup", "Snack": "Fruit"}
+    }
+  }
+
+}
+
+}

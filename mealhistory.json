@@ -1,0 +1,472 @@
+[
+    {
+        "date": "2026-02-20 22:17:10.074369",
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "weight": 50.0,
+        "height": 5.6,
+        "bmi": 15943.88
+    },
+    {
+        "date": "2026-02-20 22:19:49.311386",
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "weight": 50.0,
+        "height": 5.6,
+        "bmi": 15943.88
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "bmi": 16528.93
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "bmi": 15943.88,
+        "calories": 1100,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Vegetable Poha",
+                "Lunch": "2 Roti + Lauki + Dal",
+                "Dinner": "Palak Paneer + Salad",
+                "Snack": "Roasted Chana"
+            },
+            "Tuesday": {
+                "Breakfast": "Moong Dal Cheela",
+                "Lunch": "Brown Rice + Rajma",
+                "Dinner": "Mix Veg",
+                "Snack": "Buttermilk"
+            },
+            "Wednesday": {
+                "Breakfast": "Oats Upma",
+                "Lunch": "2 Roti + Chana Dal",
+                "Dinner": "Tinda Sabzi",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Vegetable Daliya",
+                "Lunch": "Khichdi",
+                "Dinner": "Paneer Bhurji",
+                "Snack": "Makhana"
+            },
+            "Friday": {
+                "Breakfast": "Besan Cheela",
+                "Lunch": "2 Roti + Bhindi",
+                "Dinner": "Dal Soup",
+                "Snack": "Coconut Water"
+            },
+            "Saturday": {
+                "Breakfast": "Sprouts Salad",
+                "Lunch": "Vegetable Pulao",
+                "Dinner": "Grilled Paneer",
+                "Snack": "Nuts"
+            },
+            "Sunday": {
+                "Breakfast": "Light Paratha + Curd",
+                "Lunch": "Dal + Rice",
+                "Dinner": "Vegetable Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "calories": 1100,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Vegetable Poha",
+                "Lunch": "2 Roti + Lauki + Dal",
+                "Dinner": "Palak Paneer + Salad",
+                "Snack": "Roasted Chana"
+            },
+            "Tuesday": {
+                "Breakfast": "Moong Dal Cheela",
+                "Lunch": "Brown Rice + Rajma",
+                "Dinner": "Mix Veg",
+                "Snack": "Buttermilk"
+            },
+            "Wednesday": {
+                "Breakfast": "Oats Upma",
+                "Lunch": "2 Roti + Chana Dal",
+                "Dinner": "Tinda Sabzi",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Vegetable Daliya",
+                "Lunch": "Khichdi",
+                "Dinner": "Paneer Bhurji",
+                "Snack": "Makhana"
+            },
+            "Friday": {
+                "Breakfast": "Besan Cheela",
+                "Lunch": "2 Roti + Bhindi",
+                "Dinner": "Dal Soup",
+                "Snack": "Coconut Water"
+            },
+            "Saturday": {
+                "Breakfast": "Sprouts Salad",
+                "Lunch": "Vegetable Pulao",
+                "Dinner": "Grilled Paneer",
+                "Snack": "Nuts"
+            },
+            "Sunday": {
+                "Breakfast": "Light Paratha + Curd",
+                "Lunch": "Dal + Rice",
+                "Dinner": "Vegetable Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "calories": 1320,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Vegetable Poha",
+                "Lunch": "2 Roti + Lauki + Dal",
+                "Dinner": "Palak Paneer + Salad",
+                "Snack": "Roasted Chana"
+            },
+            "Tuesday": {
+                "Breakfast": "Moong Dal Cheela",
+                "Lunch": "Brown Rice + Rajma",
+                "Dinner": "Mix Veg",
+                "Snack": "Buttermilk"
+            },
+            "Wednesday": {
+                "Breakfast": "Oats Upma",
+                "Lunch": "2 Roti + Chana Dal",
+                "Dinner": "Tinda Sabzi",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Vegetable Daliya",
+                "Lunch": "Khichdi",
+                "Dinner": "Paneer Bhurji",
+                "Snack": "Makhana"
+            },
+            "Friday": {
+                "Breakfast": "Besan Cheela",
+                "Lunch": "2 Roti + Bhindi",
+                "Dinner": "Dal Soup",
+                "Snack": "Coconut Water"
+            },
+            "Saturday": {
+                "Breakfast": "Sprouts Salad",
+                "Lunch": "Vegetable Pulao",
+                "Dinner": "Grilled Paneer",
+                "Snack": "Nuts"
+            },
+            "Sunday": {
+                "Breakfast": "Light Paratha + Curd",
+                "Lunch": "Dal + Rice",
+                "Dinner": "Vegetable Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "South",
+        "goal": "Thyroid Care",
+        "diet": "Non-Veg",
+        "calories": 1608,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Grilled Fish",
+                "Dinner": "Chicken Stew",
+                "Snack": "Walnuts"
+            },
+            "Tuesday": {
+                "Breakfast": "Omelette",
+                "Lunch": "Fish Curry",
+                "Dinner": "Egg Curry",
+                "Snack": "Pumpkin Seeds"
+            },
+            "Wednesday": {
+                "Breakfast": "Egg Dosa",
+                "Lunch": "Chicken + Rice",
+                "Dinner": "Fish Soup",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Chicken Curry",
+                "Dinner": "Grilled Fish",
+                "Snack": "Almonds"
+            },
+            "Friday": {
+                "Breakfast": "Masala Omelette",
+                "Lunch": "Fish Fry",
+                "Dinner": "Egg Bhurji",
+                "Snack": "Buttermilk"
+            },
+            "Saturday": {
+                "Breakfast": "Egg Sandwich",
+                "Lunch": "Chicken + Roti",
+                "Dinner": "Soup",
+                "Snack": "Coconut Water"
+            },
+            "Sunday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Light Chicken Rice",
+                "Dinner": "Clear Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "Veg",
+        "calories": 1760,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Vegetable Poha",
+                "Lunch": "2 Roti + Lauki + Dal",
+                "Dinner": "Palak Paneer + Salad",
+                "Snack": "Roasted Chana"
+            },
+            "Tuesday": {
+                "Breakfast": "Moong Dal Cheela",
+                "Lunch": "Brown Rice + Rajma",
+                "Dinner": "Mix Veg",
+                "Snack": "Buttermilk"
+            },
+            "Wednesday": {
+                "Breakfast": "Oats Upma",
+                "Lunch": "2 Roti + Chana Dal",
+                "Dinner": "Tinda Sabzi",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Vegetable Daliya",
+                "Lunch": "Khichdi",
+                "Dinner": "Paneer Bhurji",
+                "Snack": "Makhana"
+            },
+            "Friday": {
+                "Breakfast": "Besan Cheela",
+                "Lunch": "2 Roti + Bhindi",
+                "Dinner": "Dal Soup",
+                "Snack": "Coconut Water"
+            },
+            "Saturday": {
+                "Breakfast": "Sprouts Salad",
+                "Lunch": "Vegetable Pulao",
+                "Dinner": "Grilled Paneer",
+                "Snack": "Nuts"
+            },
+            "Sunday": {
+                "Breakfast": "Light Paratha + Curd",
+                "Lunch": "Dal + Rice",
+                "Dinner": "Vegetable Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "North",
+        "goal": "Healthy",
+        "diet": "Veg",
+        "calories": 1300,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Paratha + Curd",
+                "Lunch": "Rajma + Rice",
+                "Dinner": "Mix Veg",
+                "Snack": "Lassi"
+            },
+            "Tuesday": {
+                "Breakfast": "Poha",
+                "Lunch": "Dal + Roti",
+                "Dinner": "Paneer Curry",
+                "Snack": "Fruit"
+            },
+            "Wednesday": {
+                "Breakfast": "Upma",
+                "Lunch": "Chole + Rice",
+                "Dinner": "Vegetable Soup",
+                "Snack": "Nuts"
+            },
+            "Thursday": {
+                "Breakfast": "Daliya",
+                "Lunch": "Kadhi + Rice",
+                "Dinner": "Palak Sabzi",
+                "Snack": "Buttermilk"
+            },
+            "Friday": {
+                "Breakfast": "Besan Cheela",
+                "Lunch": "Dal + Roti",
+                "Dinner": "Vegetable Curry",
+                "Snack": "Fruit"
+            },
+            "Saturday": {
+                "Breakfast": "Sprouts",
+                "Lunch": "Vegetable Pulao",
+                "Dinner": "Paneer Tikka",
+                "Snack": "Nuts"
+            },
+            "Sunday": {
+                "Breakfast": "Stuffed Paratha",
+                "Lunch": "Dal + Rice",
+                "Dinner": "Light Sabzi",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "South",
+        "goal": "Thyroid Care",
+        "diet": "Non-Veg",
+        "calories": 1200,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Grilled Fish",
+                "Dinner": "Chicken Stew",
+                "Snack": "Walnuts"
+            },
+            "Tuesday": {
+                "Breakfast": "Omelette",
+                "Lunch": "Fish Curry",
+                "Dinner": "Egg Curry",
+                "Snack": "Pumpkin Seeds"
+            },
+            "Wednesday": {
+                "Breakfast": "Egg Dosa",
+                "Lunch": "Chicken + Rice",
+                "Dinner": "Fish Soup",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Chicken Curry",
+                "Dinner": "Grilled Fish",
+                "Snack": "Almonds"
+            },
+            "Friday": {
+                "Breakfast": "Masala Omelette",
+                "Lunch": "Fish Fry",
+                "Dinner": "Egg Bhurji",
+                "Snack": "Buttermilk"
+            },
+            "Saturday": {
+                "Breakfast": "Egg Sandwich",
+                "Lunch": "Chicken + Roti",
+                "Dinner": "Soup",
+                "Snack": "Coconut Water"
+            },
+            "Sunday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Light Chicken Rice",
+                "Dinner": "Clear Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "South",
+        "goal": "Thyroid Care",
+        "diet": "Non-Veg",
+        "calories": 1200,
+        "plan": {
+            "Monday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Grilled Fish",
+                "Dinner": "Chicken Stew",
+                "Snack": "Walnuts"
+            },
+            "Tuesday": {
+                "Breakfast": "Omelette",
+                "Lunch": "Fish Curry",
+                "Dinner": "Egg Curry",
+                "Snack": "Pumpkin Seeds"
+            },
+            "Wednesday": {
+                "Breakfast": "Egg Dosa",
+                "Lunch": "Chicken + Rice",
+                "Dinner": "Fish Soup",
+                "Snack": "Fruit"
+            },
+            "Thursday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Chicken Curry",
+                "Dinner": "Grilled Fish",
+                "Snack": "Almonds"
+            },
+            "Friday": {
+                "Breakfast": "Masala Omelette",
+                "Lunch": "Fish Fry",
+                "Dinner": "Egg Bhurji",
+                "Snack": "Buttermilk"
+            },
+            "Saturday": {
+                "Breakfast": "Egg Sandwich",
+                "Lunch": "Chicken + Roti",
+                "Dinner": "Soup",
+                "Snack": "Coconut Water"
+            },
+            "Sunday": {
+                "Breakfast": "Boiled Eggs",
+                "Lunch": "Light Chicken Rice",
+                "Dinner": "Clear Soup",
+                "Snack": "Fruit"
+            }
+        }
+    },
+    {
+        "region": "South",
+        "goal": "Thyroid Care",
+        "diet": "Non-Veg"
+    },
+    {
+        "region": "South",
+        "goal": "Thyroid Care",
+        "diet": "Non-Veg"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "both"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "veg"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "veg"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "both"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "both"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "both"
+    },
+    {
+        "region": "North",
+        "goal": "Weight Loss",
+        "diet": "both"
+    }
+]
